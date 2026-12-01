@@ -22,7 +22,7 @@ jobs:
         python-version: ["311", "312", "313", "314", "314t", "315"]
     runs-on: ubuntu-slim
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - uses: boidolr/actions/run-tox@4f0cba0673e67b0bfb753d6daf29846ab07c3bd0 # main
         with:
@@ -31,7 +31,7 @@ jobs:
   precommit:
     runs-on: ubuntu-slim
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - uses: boidolr/actions/run-precommit@4f0cba0673e67b0bfb753d6daf29846ab07c3bd0 # main
         env:
           UV_PYTHON: "3.15"
