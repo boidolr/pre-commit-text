@@ -24,7 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
-      - uses: boidolr/actions/run-tox@4f0cba0673e67b0bfb753d6daf29846ab07c3bd0 # main
+      - uses: boidolr/actions/run-tox@cc64d5830b42bca1c35ea7b40f03b7aca1473faf # main
         with:
           python-version: ${{ matrix.python-version }}
 
@@ -32,6 +32,6 @@ jobs:
     runs-on: ubuntu-slim
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-      - uses: boidolr/actions/run-precommit@4f0cba0673e67b0bfb753d6daf29846ab07c3bd0 # main
+      - uses: boidolr/actions/run-precommit@cc64d5830b42bca1c35ea7b40f03b7aca1473faf # main
         env:
           UV_PYTHON: "3.15"
